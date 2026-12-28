@@ -1,0 +1,8 @@
+# Bisher gepostet / erstellt (nicht wiederholen)
+Format: Datum | Genre | Titel | Status
+- 2026-12-27 | Thriller | Die letzte Bahn (3 Teile) | erstellt
+- 2026-12-27 | Grusel | Nachtschicht (3 Teile), Die Wachsfigur (3 Teile) | erstellt
+- 2026-12-27 | Fakten | 4 Fakten die wie gelogen klingen; 3 Fakten die niemand glaubt | erstellt
+- 2026-12-27 | Song-Story | Der Erlkönig | erstellt
+- 2026-12-27 | Thriller | Die Kopie (3 Teile, abgeschlossen) | erstellt
+- 2026-12-28 | Comedy | Claude und der Fisch | gepostet
