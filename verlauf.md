@@ -9,3 +9,4 @@ Format: Datum | Genre | Titel | Status
 - 2026-12-28 | Thriller | Zwei Personen im Aufzug | gepostet
 - 2026-12-28 | Fakten | Das Tier, das es nie gab (Eiffelturm, Meerschweinchen, Einhorn) | gepostet
 - 2026-12-28 | Sagen-Story | Die Frau mit den Erbsen (Heinzelmännchen zu Köln) | gepostet
+- 2026-12-28 | Comedy | Mein Saugroboter kündigt (Maximilian und der Gartenzwerg) | Upload versucht
