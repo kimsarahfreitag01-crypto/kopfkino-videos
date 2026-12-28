@@ -7,4 +7,4 @@ Format: Datum | Genre | Titel | Status
 - 2026-12-27 | Thriller | Die Kopie (3 Teile, abgeschlossen) | erstellt
 - 2026-12-28 | Comedy | Claude und der Fisch | gepostet
 - 2026-12-28 | Thriller | Zwei Personen im Aufzug | gepostet
-- 2026-12-28 | Fakten | Das Tier, das es nie gab (Eiffelturm, Meerschweinchen, Einhorn) | Upload versucht
+- 2026-12-28 | Fakten | Das Tier, das es nie gab (Eiffelturm, Meerschweinchen, Einhorn) | gepostet
