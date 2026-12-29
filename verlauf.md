@@ -14,4 +14,4 @@ Format: Datum | Genre | Titel | Status
 - 2026-12-29 | Fakten | Rate das Tier (6 Hinweise, Schnabeltier) | gepostet
 - 2026-12-29 | Comedy | Der Parkplatzkrieg (Herr Wuttke, Frau Sommer, Platz 21 und 12) | gepostet
 - 2026-12-29 | Sagen-Story | Nur was du tragen kannst (Die Weiber von Weinsberg) | gepostet
-- 2026-12-29 | Thriller | Steig nicht aus (Nachtbus, Zettel der alten Dame, gelbe Mütze) | Upload versucht
+- 2026-12-29 | Thriller | Steig nicht aus (Nachtbus, Zettel der alten Dame, gelbe Mütze) | gepostet
