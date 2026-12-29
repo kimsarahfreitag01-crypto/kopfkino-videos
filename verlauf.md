@@ -12,4 +12,4 @@ Format: Datum | Genre | Titel | Status
 - 2026-12-28 | Comedy | Mein Saugroboter kündigt (Maximilian und der Gartenzwerg) | gepostet
 - 2026-12-29 | Thriller | Schlafen Sie tief? (Wohnungsbesichtigung, Spieluhr, Foto von 1974) | gepostet
 - 2026-12-29 | Fakten | Rate das Tier (6 Hinweise, Schnabeltier) | gepostet
-- 2026-12-29 | Comedy | Der Parkplatzkrieg (Herr Wuttke, Frau Sommer, Platz 21 und 12) | Upload versucht
+- 2026-12-29 | Comedy | Der Parkplatzkrieg (Herr Wuttke, Frau Sommer, Platz 21 und 12) | gepostet
