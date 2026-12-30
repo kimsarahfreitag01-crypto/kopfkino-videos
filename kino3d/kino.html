@@ -1,0 +1,14 @@
+<style>@font-face{font-family:Montserrat;font-weight:100 900;src:url('/font.ttf')}body{margin:0;background:#000}</style><canvas id=o width=1080 height=1920></canvas>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><script type="module">
+import {Stage} from '/engine.js';
+await document.fonts.load('800 60px Montserrat');
+const mod=await import('/'+(new URLSearchParams(location.search).get('story')||'story')+'.js');
+const TL=await (await fetch('/timeline.json')).json(),S=new Stage(1);window.S=S;const st=await mod.build(S);
+const x=o.getContext('2d');const COL={tel:'#5fe3ff',...(mod.FARBEN||{})};
+function caps(s,t){for(const l of s.lines){if(t<l.t-.03||t>l.t+l.d+.22)continue;const u=t-l.t,W=l.words;const g=[];let c=[];for(const w of W){c.push(w);if(c.length==3||/[.!?,]$/.test(w[0])){g.push(c);c=[]}}if(c.length)g.push(c);for(let i=g.length-1;i>0;i--)if(g[i].length==1&&g[i-1].length>1&&!/[.!?,]$/.test(g[i-1].at(-1)[0])){if(g[i-1].length<3)g[i-1].push(g.splice(i,1)[0][0]);else g[i].unshift(g[i-1].pop())}
+  let k=g.findIndex((q,i)=>u<(g[i+1]?g[i+1][0][1]:1e9));const q=g[k],up=l.mode=='schrei',A=q.map(w=>up?w[0].toUpperCase():w[0]);let z=up?104:88;const f=()=>x.font=`800 ${z}px Montserrat`;f();const sp=()=>z*.27,wd=()=>A.reduce((a,w)=>a+x.measureText(w).width,0)+sp()*(A.length-1);while(wd()>930){z-=3;f()}
+  const p=Math.min(1,Math.max(0,(u-q[0][1]+.03)/.12)),sc=.82+.18*(1-Math.pow(1-p,3))+.06*Math.sin(p*Math.PI);x.save();x.translate(540,1400);x.scale(sc,sc);if(up)x.rotate(-.025);let X=-wd()/2;x.textBaseline='middle';x.lineJoin='round';
+  A.forEach((w,i)=>{const on=u>=q[i][1]-.02;x.strokeStyle='rgba(0,0,0,.92)';x.lineWidth=z*.2;x.shadowColor='rgba(0,0,0,.6)';x.shadowBlur=18;x.strokeText(w,X,0);x.shadowBlur=0;x.fillStyle=on?(COL[l.who]||'#ffd23f'):'#fff';x.fillText(w,X,0);X+=x.measureText(w).width+sp()});x.restore();break}}
+window.shot=(i,t,q=.93)=>{const s=TL.shots[i];st.frame(s,t);S.render(s.start+t);x.drawImage(S.r.domElement,0,0);caps(s,t);return o.toDataURL('image/jpeg',q)};
+window.TL=TL;window.ready=1;
+</script>
