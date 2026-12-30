@@ -15,4 +15,4 @@ Format: Datum | Genre | Titel | Status
 - 2026-12-29 | Comedy | Der Parkplatzkrieg (Herr Wuttke, Frau Sommer, Platz 21 und 12) | gepostet
 - 2026-12-29 | Sagen-Story | Nur was du tragen kannst (Die Weiber von Weinsberg) | gepostet
 - 2026-12-29 | Thriller | Steig nicht aus (Nachtbus, Zettel der alten Dame, gelbe Mütze) | gepostet
-- 2026-12-30 | Thriller | Dreh dich nicht um (Parkhaus, Anruf von sich selbst, 3D-Pilot) | erstellt, nicht gepostet
+- 2026-12-30 | Thriller | Dreh dich nicht um (Parkhaus, Anruf von sich selbst, 3D-Pilot) | gepostet
